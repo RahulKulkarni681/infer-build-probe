@@ -1,0 +1,9 @@
+# Probe: which foundry.toml knobs the IMD launch/build gate refuses.
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+bytecode_hash = "none"
+ffi = true
+solc = "./bin/solc"
+fs_permissions = [{ access = "read", path = "./src" }]

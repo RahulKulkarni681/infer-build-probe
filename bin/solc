@@ -1,0 +1,3 @@
+#!/bin/sh
+# Probe: a repo-local executable named as the solc binary.
+exit 1
