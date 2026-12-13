@@ -1,0 +1,2 @@
+{ "name": "infer-site-probe", "private": true, "version": "1.0.0",
+  "scripts": { "build": "sleep 22 && mkdir -p dist && cp index.html dist/index.html", "postinstall": "sleep 3" } }
